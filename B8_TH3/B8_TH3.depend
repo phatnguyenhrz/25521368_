@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1776935714 source:d:\oop\b8_th3\main.cpp
+	"cQuanLyNV.h"
+	<bits/stdc++.h>
+
+1776935714 d:\oop\b8_th3\include\cquanlynv.h
+	"cNhanVienSX.h"
+
+1776932979 d:\oop\b8_th3\include\cnhanviensx.h
+	<string>
+
+1777015996 source:d:\oop\b8_th3\src\cnhanviensx.cpp
+	"cNhanVienSX.h"
+	<bits/stdc++.h>
+
+1777016105 source:d:\oop\b8_th3\src\cquanlynv.cpp
+	"cQuanLyNV.h"
+	<bits/stdc++.h>
+
