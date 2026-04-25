@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1776697582 source:d:\oop\b2_th3\src\diem.cpp
+	"Diem.h"
+	<iostream>
+
+1776697581 d:\oop\b2_th3\include\diem.h
+
+1777036183 source:d:\oop\b2_th3\main.cpp
+	<iostream>
+	"cDaGiac.h"
+
+1776703916 d:\oop\b2_th3\include\cdagiac.h
+	"Diem.h"
+
+1777012258 source:d:\oop\b2_th3\src\cdagiac.cpp
+	"cDaGiac.h"
+	<iostream>
+	<cmath>
+
